@@ -1,0 +1,15 @@
+{
+	"manifest_version": 3,
+
+	"name": "Вкладки в файл",
+	"description": "Сохраняем открытые вкладки в файл",
+	"version": "1.0",
+	"background": {
+		"service_worker": "background.js"
+	},
+
+	"permissions": ["tabs", "downloads"],
+	"action": {
+		"default_title": "Сохранить!"
+	}
+}
